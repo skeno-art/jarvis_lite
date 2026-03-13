@@ -1,0 +1,12 @@
+# Gemini 2026 AI Client
+google-genai>=0.1.0
+
+# Voice and Speech Recognition
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+
+# Audio Backend Support (Required for SpeechRecognition)
+PyAudio>=0.2.14
+
+# Environment Management
+python-dotenv>=1.0.0
